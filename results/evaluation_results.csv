@@ -1,0 +1,5 @@
+system,exact_match,token_f1,n_examples
+baseline,0.000284,0.097546,10570
+zero_shot,0.732450,0.819137,10570
+one_shot,0.588553,0.649250,10570
+few_shot_K=2,0.151656,0.177113,10570

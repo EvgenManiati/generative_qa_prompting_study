@@ -1,0 +1,201 @@
+id,system,question,prediction,right answers,em,f1
+56be4db0acb8001400a502ec,one_shot,Which NFL team represented the AFC at Super Bowl 50?,Denver Broncos,"['Denver Broncos', 'Denver Broncos', 'Denver Broncos']",1.0,1.0
+56be4db0acb8001400a502ed,one_shot,Which NFL team represented the NFC at Super Bowl 50?,Denver Broncos,"['Carolina Panthers', 'Carolina Panthers', 'Carolina Panthers']",0.0,0.0
+56be4db0acb8001400a502ee,one_shot,Where did Super Bowl 50 take place?,Sölden,"['Santa Clara, California', ""Levi's Stadium"", ""Levi's Stadium in the San Francisco Bay Area at Santa Clara, California.""]",0.0,0.0
+56be4db0acb8001400a502ef,one_shot,Which NFL team won Super Bowl 50?,American Football League,"['Denver Broncos', 'Denver Broncos', 'Denver Broncos']",0.0,0.0
+56be4db0acb8001400a502f0,one_shot,What color was used to emphasize the 50th anniversary of the Super Bowl?,gold,"['gold', 'gold', 'gold']",1.0,1.0
+56be8e613aeaaa14008c90d1,one_shot,What was the theme of Super Bowl 50?,the tztal Glacier Road,"['""golden anniversary""', 'gold-themed', '""golden anniversary']",0.0,0.0
+56be8e613aeaaa14008c90d2,one_shot,What day was the game played on?,"February 7, 2016","['February 7, 2016', 'February 7', 'February 7, 2016']",1.0,1.0
+56be8e613aeaaa14008c90d3,one_shot,What is the AFC short for?,Sölden,"['American Football Conference', 'American Football Conference', 'American Football Conference']",0.0,0.0
+56bea9923aeaaa14008c91b9,one_shot,What was the theme of Super Bowl 50?,the tztal Glacier Road,"['""golden anniversary""', 'gold-themed', 'gold']",0.0,0.0
+56bea9923aeaaa14008c91ba,one_shot,What does AFC stand for?,the fictional Hoffler Klinik,"['American Football Conference', 'American Football Conference', 'American Football Conference']",0.0,0.0
+56bea9923aeaaa14008c91bb,one_shot,What day was the Super Bowl played on?,"February 7, 2016","['February 7, 2016', 'February 7', 'February 7, 2016']",1.0,1.0
+56beace93aeaaa14008c91df,one_shot,Who won Super Bowl 50?,the American Football Conference (AFC) champion Denver Broncos,"['Denver Broncos', 'Denver Broncos', 'Denver Broncos']",0.0,0.4444444444444445
+56beace93aeaaa14008c91e0,one_shot,What venue did Super Bowl 50 take place in?,the Ice Q Restaurant,"[""Levi's Stadium"", ""Levi's Stadium"", ""Levi's Stadium in the San Francisco Bay Area at Santa Clara""]",0.0,0.0
+56beace93aeaaa14008c91e1,one_shot,What city did Super Bowl 50 take place in?,Sölden,"['Santa Clara', 'Santa Clara', 'Santa Clara']",0.0,0.0
+56beace93aeaaa14008c91e2,one_shot,"If Roman numerals were used, what would Super Bowl 50 have been called?",Super Bowl L,"['Super Bowl L', 'L', 'Super Bowl L']",1.0,1.0
+56beace93aeaaa14008c91e3,one_shot,Super Bowl 50 decided the NFL champion for what season?,2015,"['2015', 'the 2015 season', '2015']",1.0,1.0
+56bf10f43aeaaa14008c94fd,one_shot,What year did the Denver Broncos secure a Super Bowl title for the third time?,2014,"['2015', '2016', '2015']",0.0,0.0
+56bf10f43aeaaa14008c94fe,one_shot,What city did Super Bowl 50 take place in?,Sölden,"['Santa Clara', 'Santa Clara', 'Santa Clara']",0.0,0.0
+56bf10f43aeaaa14008c94ff,one_shot,What stadium did Super Bowl 50 take place in?,Sölden,"[""Levi's Stadium"", ""Levi's Stadium"", ""Levi's Stadium""]",0.0,0.0
+56bf10f43aeaaa14008c9500,one_shot,What was the final score of Super Bowl 50? ,tztal Glacier Road,"['24–10', '24–10', '24–10']",0.0,0.0
+56bf10f43aeaaa14008c9501,one_shot,"What month, day and year did Super Bowl 50 take place? ",February,"['February 7, 2016', 'February 7, 2016', 'February 7, 2016']",0.0,0.5
+56d20362e7d4791d009025e8,one_shot,What year was Super Bowl 50?,2015,"['2015', '2016', '2016']",1.0,1.0
+56d20362e7d4791d009025e9,one_shot,What team was the AFC champion?,Denver Broncos,"['Denver Broncos', 'Denver Broncos', 'Denver Broncos']",1.0,1.0
+56d20362e7d4791d009025ea,one_shot,What team was the NFC champion?,Carolina Panthers,"['Carolina Panthers', 'Carolina Panthers', 'Carolina Panthers']",1.0,1.0
+56d20362e7d4791d009025eb,one_shot,Who won Super Bowl 50?,the American Football Conference (AFC) champion Denver Broncos,"['Denver Broncos', 'Denver Broncos', 'Denver Broncos']",0.0,0.4444444444444445
+56d600e31c85041400946eae,one_shot,Super Bowl 50 determined the NFL champion for what season?,2015,"['2015', 'the 2015 season', '2015']",1.0,1.0
+56d600e31c85041400946eb0,one_shot,Which team won Super Bowl 50.,Sölden,"['Denver Broncos', 'Denver Broncos', 'Denver Broncos']",0.0,0.0
+56d600e31c85041400946eb1,one_shot,Where was Super Bowl 50 held?,Sölden,"['Santa Clara, California.', ""Levi's Stadium"", ""Levi's Stadium""]",0.0,0.0
+56d9895ddc89441400fdb50e,one_shot,The name of the NFL championship game is?,Sölden,"['Super Bowl', 'Super Bowl', 'Super Bowl']",0.0,0.0
+56d9895ddc89441400fdb510,one_shot,What 2015 NFL team one the AFC playoff?,Denver Broncos,"['Denver Broncos', 'Denver Broncos', 'Denver Broncos']",1.0,1.0
+56be4e1facb8001400a502f6,one_shot,Which Carolina Panthers player was named Most Valuable Player?,Cam Newton,"['Cam Newton', 'Cam Newton', 'Cam Newton']",1.0,1.0
+56be4e1facb8001400a502f9,one_shot,How many appearances have the Denver Broncos made in the Super Bowl?,eight,"['8', 'eight', 'eight']",1.0,1.0
+56be4e1facb8001400a502fa,one_shot,What year was the Carolina Panthers franchise founded?,1995,"['1995', '1995', '1995']",1.0,1.0
+56beaa4a3aeaaa14008c91c2,one_shot,What team did the Panthers defeat?,Arizona Cardinals,"['Arizona Cardinals', 'the Arizona Cardinals', 'Arizona Cardinals']",1.0,1.0
+56beaa4a3aeaaa14008c91c3,one_shot,Who did the Broncos prevent from going to the Super Bowl?,the Ice Q Restaurant,"['New England Patriots', 'the New England Patriots', 'New England Patriots']",0.0,0.0
+56bead5a3aeaaa14008c91e9,one_shot,Who did the Panthers beat in the NFC Championship Game?,Arizona Cardinals,"['Arizona Cardinals', 'the Arizona Cardinals', 'Arizona Cardinals']",1.0,1.0
+56bead5a3aeaaa14008c91ea,one_shot,Who lost to the Broncos in the AFC Championship?,20–18,"['New England Patriots', 'the New England Patriots', 'New England Patriots']",0.0,0.0
+56bead5a3aeaaa14008c91eb,one_shot,Who were the defending Super Bowl champions?,New England Patriots,"['New England Patriots', 'the New England Patriots', 'New England Patriots']",1.0,1.0
+56bead5a3aeaaa14008c91ec,one_shot,How many teams have been in the Super Bowl eight times?,four,"['four', 'four', 'four']",1.0,1.0
+56bead5a3aeaaa14008c91ed,one_shot,Who was this season's NFL MVP?,Cam Newton,"['Cam Newton', 'Cam Newton', 'Cam Newton']",1.0,1.0
+56bf159b3aeaaa14008c9507,one_shot,What was the win/loss ratio in 2015 for the Carolina Panthers during their regular season?,15–1 record,"['15–1', '15–1', '15–1']",0.0,0.6666666666666666
+56bf159b3aeaaa14008c9508,one_shot,Which Carolina Panthers team member was picked as the team's MVP in 2015? ,Cam Newton,"['Cam Newton', 'Cam Newton', 'Cam Newton']",1.0,1.0
+56bf159b3aeaaa14008c9509,one_shot,What were the win/loss game stats for the Denver Bronco's regular season in 2015?,tztal Glacier Road,"['12–4', '12–4', '12–4']",0.0,0.0
+56bf159b3aeaaa14008c950a,one_shot,How many teams have played in the Super Bowl eight times?,four,"['4', 'four', 'four']",1.0,1.0
+56bf159b3aeaaa14008c950b,one_shot,Which team did not get a chance to defend their Super Bowl XLIX win in Super Bowl 50?,New England Patriots,"['New England Patriots', 'the New England Patriots', 'New England Patriots']",1.0,1.0
+56d2045de7d4791d009025f3,one_shot,Who is the quarterback for the Panthers?,Cam Newton,"['Cam Newton', 'Cam Newton', 'Cam Newton']",1.0,1.0
+56d2045de7d4791d009025f4,one_shot,Who did Carolina beat in the NFC championship game?,Arizona Cardinals,"['Arizona Cardinals', 'the Arizona Cardinals', 'Arizona Cardinals']",1.0,1.0
+56d2045de7d4791d009025f5,one_shot,How many times have the Panthers been in the Super Bowl?,tztal Glacier Road,"['2', 'second', 'second']",0.0,0.0
+56d2045de7d4791d009025f6,one_shot,Who did Denver beat in the AFC championship?,the Arizona Cardinals,"['New England Patriots', 'the New England Patriots', 'New England Patriots']",0.0,0.0
+56d6017d1c85041400946ebe,one_shot,Who was the Most Valuable Player for the 2015 NFL season?,Cam Newton,"['Cam Newton', 'Cam Newton', 'Cam Newton']",1.0,1.0
+56d6017d1c85041400946ec1,one_shot,Who did Denver beat in the 2015 AFC Championship game?,Arizona Cardinals,"['New England Patriots', 'the New England Patriots', 'New England Patriots']",0.0,0.0
+56d6017d1c85041400946ec2,one_shot,Who did the Carolina Panthers beat in the 2015 NFC Championship game?,Arizona Cardinals,"['Arizona Cardinals', 'the Arizona Cardinals', 'Arizona Cardinals']",1.0,1.0
+56d98a59dc89441400fdb52a,one_shot,Who was the 2015 NFL MVP?,Cam Newton,"['Cam Newton', 'Cam Newton', 'Cam Newton']",1.0,1.0
+56d98a59dc89441400fdb52b,one_shot,Who did the Panthers beat to become the NFC champs?,Arizona Cardinals,"['Arizona Cardinals', 'the Arizona Cardinals', 'Arizona Cardinals']",1.0,1.0
+56d98a59dc89441400fdb52e,one_shot,What year did the Carolina Panthers form?,2014,"['1995.', '1995', '1995']",0.0,0.0
+56be4eafacb8001400a50302,one_shot,Who was the Super Bowl 50 MVP?,Von Miller,"['Von Miller', 'Von Miller', 'Miller']",1.0,1.0
+56be4eafacb8001400a50303,one_shot,How many fumbles did Von Miller force in Super Bowl 50?,two,"['2', 'two', 'two']",1.0,1.0
+56be4eafacb8001400a50304,one_shot,Which team held the scoring lead throughout the entire game?,The Broncos,"['Broncos', 'The Broncos', 'Broncos']",1.0,1.0
+56beab833aeaaa14008c91d2,one_shot,Which Denver linebacker was named Super Bowl MVP?,Von Miller,"['linebacker Von Miller', 'Von Miller', 'Miller']",1.0,1.0
+56beab833aeaaa14008c91d3,one_shot,How many solo tackles did Von Miller make at Super Bowl 50?,five,"['five solo tackles', 'five', 'five']",1.0,1.0
+56beab833aeaaa14008c91d4,one_shot,Who was limited by Denver's defense?,Newton,"[""Newton was limited by Denver's defense"", 'Newton', 'Newton']",1.0,1.0
+56beae423aeaaa14008c91f4,one_shot,How many times was Cam Newton sacked?,seven,"['seven', 'seven', 'seven']",1.0,1.0
+56beae423aeaaa14008c91f5,one_shot,Who won the Super Bowl MVP?,Von Miller,"['Von Miller', 'The Broncos', 'Miller']",1.0,1.0
+56beae423aeaaa14008c91f6,one_shot,How many turnovers did Cam Newton have?,three,"['three', 'three', 'three']",1.0,1.0
+56beae423aeaaa14008c91f7,one_shot,How many fumbles did Von Miller force?,two,"['two', 'two', 'two']",1.0,1.0
+56bf17653aeaaa14008c9511,one_shot,Who was given the esteemed status of MVP for Super Bowl 50?,Von Miller,"['Von Miller', 'Von Miller', 'Miller']",1.0,1.0
+56bf17653aeaaa14008c9513,one_shot,What position does Von Miller play for the Denver Broncos?,MVP,"['linebacker', 'linebacker', 'linebacker']",0.0,0.0
+56bf17653aeaaa14008c9514,one_shot,What was the number of solo tackles that Von Miller had in Super Bowl 50?,five,"['5', 'five', 'five']",1.0,1.0
+56bf17653aeaaa14008c9515,one_shot,How many forced fumbles did Von Miller have during the Super Bowl 50 game?,two,"['2', 'two', 'two']",1.0,1.0
+56d204ade7d4791d00902603,one_shot,Who won the MVP for the Super Bowl?,Von Miller,"['Von Miller', 'Von Miller', 'Von Miller']",1.0,1.0
+56d204ade7d4791d00902604,one_shot,How many tackles did Von Miller get during the game?,five,"['5', 'five', 'five']",1.0,1.0
+56d601e41c85041400946ece,one_shot,How many times was Cam Newton sacked in Super Bowl 50?,seven,"['seven', 'seven', 'seven']",1.0,1.0
+56d601e41c85041400946ecf,one_shot,How many times did the Denver defense force Newton into turnovers?,three,"['three', 'three', 'three']",1.0,1.0
+56d601e41c85041400946ed0,one_shot,Which Newton turnover resulted in seven points for Denver?,a fumble,"['a fumble', 'a fumble', 'fumble']",1.0,1.0
+56d601e41c85041400946ed1,one_shot,Who was the Most Valuable Player of Super Bowl 50?,Von Miller,"['Von Miller', 'Von Miller', 'Von Miller']",1.0,1.0
+56d601e41c85041400946ed2,one_shot,What position does Von Miller play?,MVP,"['linebacker', 'linebacker', 'linebacker']",0.0,0.0
+56d98b33dc89441400fdb53b,one_shot,How many times was the Panthers' quarterback sacked?,seven,"['seven', 'seven', 'seven']",1.0,1.0
+56d98b33dc89441400fdb53c,one_shot,How many times did the Broncos cause turnovers in the game?,three,"['three', 'three', 'three']",1.0,1.0
+56d98b33dc89441400fdb53d,one_shot,What Denver player caused two fumbles for the Panthers?,Von Miller,"['Von Miller', 'Von Miller', 'Von Miller']",1.0,1.0
+56d98b33dc89441400fdb53e,one_shot,How many tackles did Von Miller accomlish by himself in the game?,five,"['five', 'five', 'five']",1.0,1.0
+56be5333acb8001400a5030a,one_shot,Which network broadcasted Super Bowl 50 in the U.S.?,CBS,"['CBS', 'CBS', 'CBS']",1.0,1.0
+56be5333acb8001400a5030b,one_shot,What was the average cost for a 30 second commercial during Super Bowl 50?,$5 million,"['$5 million', '$5 million', '$5 million']",1.0,1.0
+56be5333acb8001400a5030c,one_shot,Which group headlined the Super Bowl 50 halftime show?,Coldplay,"['Coldplay', 'Coldplay', 'Coldplay']",1.0,1.0
+56be5333acb8001400a5030d,one_shot,Which performers joined the headliner during the Super Bowl 50 halftime show?,Beyoncé and Bruno Mars,"['Beyoncé and Bruno Mars', 'Beyoncé and Bruno Mars', 'Beyoncé and Bruno Mars']",1.0,1.0
+56be5333acb8001400a5030e,one_shot,At which Super Bowl did Beyonce headline the halftime show?,Super Bowl XLVIII,"['Super Bowl XLVII', 'Super Bowl XLVII', 'XLVII']",0.0,0.6666666666666666
+56beaf5e3aeaaa14008c91fd,one_shot,Who was the broadcaster for Super Bowl 50 in the United States?,CBS,"['CBS', 'CBS', 'CBS']",1.0,1.0
+56beaf5e3aeaaa14008c91fe,one_shot,What was the average cost of a 30-second commercial?,$5 million,"['$5 million', '$5 million', '$5 million']",1.0,1.0
+56beaf5e3aeaaa14008c91ff,one_shot,What halftime performer previously headlined Super Bowl XLVII?,Bruno Mars,"['Beyoncé', 'Beyoncé', 'Beyoncé']",0.0,0.0
+56beaf5e3aeaaa14008c9200,one_shot,What halftime performer previously headlined Super Bowl XLVIII?,Bruno Mars,"['Bruno Mars', 'Bruno Mars', 'Mars']",1.0,1.0
+56beaf5e3aeaaa14008c9201,one_shot,Who was the main performer at this year's halftime show?,Bruno Mars,"['Coldplay', 'Coldplay', 'Coldplay']",0.0,0.0
+56bf1ae93aeaaa14008c951b,one_shot,Which network broadcasted the 50th Super Bowl game? ,CBS,"['CBS', 'CBS', 'CBS']",1.0,1.0
+56bf1ae93aeaaa14008c951c,one_shot,What was the average cost for a TV ad lasting 30 seconds during Super Bowl 50?,$5 million,"['$5 million', '$5 million', '$5 million']",1.0,1.0
+56bf1ae93aeaaa14008c951e,one_shot,Who was the male singer who performed as a special guest during Super Bowl 50?,Beyoncé,"['Bruno Mars', 'Bruno Mars', 'Bruno Mars,']",0.0,0.0
+56bf1ae93aeaaa14008c951f,one_shot,What ranking does the Super Bowl 50 halftime show have on the list of most watched TV broadcasts?,third,"['third', 'third', 'third']",1.0,1.0
+56d2051ce7d4791d00902608,one_shot,What station aired the Super Bowl?,CBS,"['CBS', 'CBS', 'CBS']",1.0,1.0
+56d2051ce7d4791d00902609,one_shot,How much money did a 1/2 minute commercial cost?,$5 million,"['$5 million', '$5 million', '$5 million']",1.0,1.0
+56d2051ce7d4791d0090260a,one_shot,What band headlined half-time during Super Bowl 50?,Coldplay,"['Coldplay', 'Coldplay', 'Coldplay']",1.0,1.0
+56d2051ce7d4791d0090260b,one_shot,What two artists came out with Coldplay during the half-time show?,Beyoncé and Bruno Mars,"['Beyoncé and Bruno Mars', 'Beyoncé and Bruno Mars', 'Beyoncé and Bruno Mars']",1.0,1.0
+56d602631c85041400946ed8,one_shot,Who broadcast the Super Bowl on TV?,CBS,"['CBS', 'CBS', 'CBS']",1.0,1.0
+56d602631c85041400946eda,one_shot,Who headlined the halftime show for Super Bowl 50?,Beyoncé and Bruno Mars,"['Coldplay', 'Coldplay', 'Coldplay']",0.0,0.0
+56d602631c85041400946edb,one_shot,Who were special guests for the Super Bowl halftime show?,Beyoncé and Bruno Mars,"['Beyoncé and Bruno Mars', 'Beyoncé and Bruno Mars', 'Beyoncé and Bruno Mars']",1.0,1.0
+56d602631c85041400946edc,one_shot,Which Super Bowl halftime show did Beyoncé headline?,Super Bowl XLVIII,"['Super Bowl XLVII', 'Super Bowl XLVII', 'Super Bowl XLVII']",0.0,0.6666666666666666
+56d98c53dc89441400fdb544,one_shot,What was the cost for a half minute ad?,$5 million,"['$5 million', '$5 million', '$5 million for a 30-second']",1.0,1.0
+56d98c53dc89441400fdb545,one_shot,Who lead the Super Bowl 50 halftime performance?,Beyoncé and Bruno Mars,"['Coldplay', 'Coldplay', 'Coldplay']",0.0,0.0
+56d98c53dc89441400fdb546,one_shot,What other two famous performers were part of the Super Bowl 50 halftime?,Beyoncé and Bruno Mars,"['Beyoncé and Bruno Mars', 'Beyoncé and Bruno Mars', 'Beyoncé and Bruno Mars']",1.0,1.0
+56d98c53dc89441400fdb548,one_shot,What performer lead the Super Bowl XLVIII halftime show?,Bruno Mars,"['Bruno Mars', 'Coldplay', 'Coldplay']",1.0,1.0
+56be53b8acb8001400a50314,one_shot,Who was the NFL Commissioner in early 2012?,Roger Goodell,"['Roger Goodell', 'Roger Goodell', 'Goodell']",1.0,1.0
+56be53b8acb8001400a50315,one_shot,Which Super Bowl did Roger Goodell speak about?,50th,"['the 50th Super Bowl', 'the 50th', '50th']",1.0,1.0
+56be53b8acb8001400a50316,one_shot,In what year did Roger Goodell call Super Bowl 50 'an important game for us as a league'?,2012,"['2012', '2012', '2012']",1.0,1.0
+56beafca3aeaaa14008c9207,one_shot,Who is the Commissioner of the National Football League?,Roger Goodell,"['Roger Goodell', 'Roger Goodell', 'Goodell']",1.0,1.0
+56beafca3aeaaa14008c9208,one_shot,When did he make the quoted remarks about Super Bowl 50?,December 2014,"['early 2012', 'In early 2012', '2012']",0.0,0.0
+56bf42f53aeaaa14008c95a3,one_shot,Who was the commissioner of the NFL in 2012? ,Roger Goodell,"['Roger Goodell', 'Roger Goodell', 'Goodell']",1.0,1.0
+56d2053ae7d4791d00902610,one_shot,Who if the commissioner of the NFL?,Roger Goodell,"['Roger Goodell', 'Roger Goodell', 'Goodell']",1.0,1.0
+56d6edd00d65d21400198250,one_shot,Who is the commissioner of the NFL?,Roger Goodell,"['Roger Goodell', 'Roger Goodell', 'Goodell']",1.0,1.0
+56d6edd00d65d21400198251,one_shot,"In early 2012, Goodell said that Super Bowl 50 would be what?","""an important game for us as a league""","['spectacular', 'an important game for us as a league', 'spectacular']",1.0,1.0
+56d98d0adc89441400fdb54e,one_shot,What one word did the NFL commissioner use to describe what Super Bowl 50 was intended to be?,"""an important game for us as a league""","['spectacular', 'spectacular', 'spectacular']",0.0,0.0
+56d98d0adc89441400fdb54f,one_shot,"What year did Roger Goodell announce that Super Bowl 50 would be ""important""?",2012,"['2012', '2012', '2012']",1.0,1.0
+56be5438acb8001400a5031a,one_shot,Which Louisiana venue was one of three considered for Super Bowl 50?,New Orleans' Mercedes-Benz Superdome,"[""New Orleans' Mercedes-Benz Superdome"", ""New Orleans' Mercedes-Benz Superdome"", 'Mercedes-Benz Superdome']",1.0,1.0
+56be5438acb8001400a5031b,one_shot,Which Florida venue was one of three considered for Super Bowl 50?,New Orleans' Mercedes-Benz Superdome,"[""Miami's Sun Life Stadium"", ""Miami's Sun Life Stadium"", 'Sun Life Stadium']",0.0,0.0
+56be5438acb8001400a5031c,one_shot,Which California venue was one of three considered for Super Bowl 50?,the Ice Q Restaurant,"[""San Francisco Bay Area's Levi's Stadium"", ""San Francisco Bay Area's Levi's Stadium"", ""Levi's Stadium""]",0.0,0.0
+56beb03c3aeaaa14008c920b,one_shot,What venue in Miami was a candidate for the site of Super Bowl 50?,Sun Life Stadium,"['Sun Life Stadium', 'Sun Life Stadium', 'Sun Life Stadium']",1.0,1.0
+56beb03c3aeaaa14008c920d,one_shot,What site is located in the San Francisco Bay Area?,Levi's Stadium,"[""Levi's Stadium"", ""Levi's Stadium"", ""Levi's Stadium""]",1.0,1.0
+56bf3c633aeaaa14008c9580,one_shot,What is the name of San Francisco's stadium when looked at as a possibility for Super Bowl 50?,the Ice Q Restaurant,"[""Levi's Stadium"", ""Levi's Stadium"", ""Levi's Stadium.""]",0.0,0.0
+56bf3c633aeaaa14008c9581,one_shot,What was the name of New Orleans' superdome at the time that Super Bowl 50 took place?,Mercedes-Benz Superdome,"['Mercedes-Benz Superdome', 'Mercedes-Benz Superdome', 'Mercedes-Benz Superdome']",1.0,1.0
+56bf3c633aeaaa14008c9582,one_shot,What was the given name of Miami's stadium at the time of Super Bowl 50?,Sun Life Stadium,"['Sun Life Stadium', 'Sun Life Stadium', 'Sun Life Stadium']",1.0,1.0
+56d20564e7d4791d00902612,one_shot,What three stadiums did the NFL decide between for the game?,"New Orleans' Mercedes-Benz Superdome, Miami's Sun Life Stadium, and the San Francisco Bay Area's Levi's Stadium","[""New Orleans' Mercedes-Benz Superdome, Miami's Sun Life Stadium, and the San Francisco Bay Area's Levi's Stadium"", ""New Orleans' Mercedes-Benz Superdome, Miami's Sun Life Stadium, and the San Francisco Bay Area's Levi's Stadium."", ""New Orleans' Mercedes-Benz Superdome, Miami's Sun Life Stadium, and the San Francisco Bay Area's Levi's Stadium.""]",1.0,1.0
+56d6ee6e0d65d21400198254,one_shot,How many sites did the NFL narrow down Super Bowl 50's location to?,three,"['three', 'three', 'three']",1.0,1.0
+56d6ee6e0d65d21400198255,one_shot,"One of the sites, Merceds-Benz Superdome, is located where?",Sölden,"['New Orleans', 'New Orleans', ""New Orleans'""]",0.0,0.0
+56d6ee6e0d65d21400198256,one_shot,What is the name of the stadium in Miami that was considered?,Sun Life Stadium,"['Sun Life Stadium', 'Sun Life Stadium', 'Sun Life Stadium']",1.0,1.0
+56d6ee6e0d65d21400198257,one_shot,What was the third city that was considered?,Sölden,"['San Francisco', 'San Francisco', ""San Francisco Bay Area's""]",0.0,0.0
+56d6ee6e0d65d21400198258,one_shot,What is the name of the stadium in San Francisco Bay Area?,Levi's Stadium,"[""Levi's Stadium."", ""Levi's Stadium"", ""Levi's Stadium.""]",1.0,1.0
+56d98db6dc89441400fdb552,one_shot,What Florida stadium was considered for Super Bowl 50?,San Francisco Bay Area's Levi's Stadium,"['Sun Life Stadium', 'Sun Life Stadium', 'Sun Life Stadium']",0.0,0.2222222222222222
+56d98db6dc89441400fdb553,one_shot,What New Orleans stadium was considered for Super Bowl 50?,Mercedes-Benz Superdome,"['Mercedes-Benz Superdome', 'Mercedes-Benz Superdome', 'Mercedes-Benz Superdome,']",1.0,1.0
+56d98db6dc89441400fdb554,one_shot,What is the name of the stadium where Super Bowl 50 was played?,Sölden,"[""Levi's Stadium."", ""Levi's Stadium"", ""Levi's Stadium.""]",0.0,0.0
+56be54bdacb8001400a50322,one_shot,When were the two finalists for hosting Super Bowl 50 announced?,December 2014,"['October 16, 2012', 'October 16, 2012,', 'October 16, 2012']",0.0,0.0
+56be54bdacb8001400a50323,one_shot,How many times has the South Florida/Miami area hosted the Super Bowl?,10,"['10', '10', '10']",1.0,1.0
+56be54bdacb8001400a50324,one_shot,What was the most recent Super Bowl hosted in the South Florida/Miami area?,Super Bowl XLIV,"['Super Bowl XLIV', 'Super Bowl XLIV', '2010']",1.0,1.0
+56be54bdacb8001400a50325,one_shot,When was the most recent Super Bowl hosted in the South Florida/Miami area?,2010,"['2010', '2010', '2010']",1.0,1.0
+56be54bdacb8001400a50326,one_shot,When did the San Francisco Bay area last host the Super Bowl?,1985,"['1985', '1985', '1985']",1.0,1.0
+56beb0f43aeaaa14008c921b,one_shot,What was the other finalist besides Levi's Stadium?,Sun Life Stadium,"['Sun Life Stadium', 'Sun Life Stadium', 'Sun Life Stadium']",1.0,1.0
+56beb0f43aeaaa14008c921c,one_shot,When were the finalists announced?,December 2014,"['October 16, 2012', 'October 16, 2012', 'October 16, 2012,']",0.0,0.0
+56beb0f43aeaaa14008c921d,one_shot,In what venue did Super Bowl XIX take place?,the Ice Q Restaurant,"['Stanford Stadium', 'Stanford Stadium', 'Stanford Stadium']",0.0,0.0
+56beb0f43aeaaa14008c921e,one_shot,On what date did the Florida legislature decide against the plan to renovate the Miami stadium?,"May 3, 2013","['May 3, 2013', 'May 3, 2013', 'May 3, 2013']",1.0,1.0
+56beb0f43aeaaa14008c921f,one_shot,In what year was the Super Bowl last held in the Miami/South Florida area?,1985,"['2010', '2010', '2010']",0.0,0.0
+56bf21b43aeaaa14008c9525,one_shot,How many times has a Super Bowl taken place at Miami's Sun Life Stadium?,Rettenbach,"['two', '10', '10']",0.0,0.0
+56bf21b43aeaaa14008c9526,one_shot,What was the last Super Bowl that took place at Sun Life Stadium in Miami? ,Rettenbach glacier,"['Super Bowl XLIV', 'Super Bowl XLIV', '2010']",0.0,0.0
+56bf21b43aeaaa14008c9528,one_shot,"In 2012, how many stadiums were named as finalists for hosting Super Bowl 50 before the final stadium was chosen?",Rettenbach,"['two', 'two', 'two']",0.0,0.0
+56bf21b43aeaaa14008c9529,one_shot,What was the entity that stepped in and caused Miami's Sun Life Stadium to no longer be in the running to host Super Bowl 50?,Ice Q Restaurant,"['Florida legislature', 'the Florida legislature', 'Florida legislature']",0.0,0.0
+56d6ef6a0d65d21400198260,one_shot,"Prior to this consideration, when did San Francisco last host a Super Bowl?",1985,"['1985', '1985', '1985']",1.0,1.0
+56d6ef6a0d65d21400198262,one_shot,What other city has hosted the Super Bowl ten times?,New Orleans,"['New Orleans', 'New Orleans', 'New Orleans']",1.0,1.0
+56d98f0ddc89441400fdb558,one_shot,What date were the top two stadium choices for Super Bowl 50 announced?,"October 16, 2012","['October 16, 2012', 'October 16, 2012', 'October 16, 2012,']",1.0,1.0
+56d98f0ddc89441400fdb559,one_shot,How many times prios has the Sun Life Stadium had Super Bowls?,Rettenbach,"['10.', '10', '10 times']",0.0,0.0
+56d98f0ddc89441400fdb55a,one_shot,What city is tied with Miami for hosting the Super Bowl?,New Orleans,"['New Orleans', 'New Orleans', 'New Orleans']",1.0,1.0
+56d98f0ddc89441400fdb55b,one_shot,When was the last time San Francisco hosted a Super Bowl?,1985,"['1985', '1985', '1985']",1.0,1.0
+56d98f0ddc89441400fdb55c,one_shot,Who decided not to approve paying for renovations at Sun Life Stadium that the league wanted for them to do to host Super Bowl 50?,the Florida legislature,"['Florida legislature', 'the Florida legislature', 'Florida legislature']",1.0,1.0
+56be5523acb8001400a5032c,one_shot,When was Levi's Stadium awarded the right to host Super Bowl 50?,"May 21, 2013","['May 21, 2013', 'May 21, 2013', 'May 21, 2013,']",1.0,1.0
+56be5523acb8001400a5032d,one_shot,Who voted on the venue for Super Bowl 50?,the Ice Q Restaurant,"['NFL owners', 'NFL owners', 'NFL owners']",0.0,0.0
+56be5523acb8001400a5032e,one_shot,When did Lev's Stadium open?,December 2014,"['2014', 'in 2014', '2014']",0.0,0.6666666666666666
+56be5523acb8001400a5032f,one_shot,How much did it cost to build Levi's Stadium?,$1.2 billion,"['$1.2 billion', '$1.2 billion', '$1.2 billion']",1.0,1.0
+56be5523acb8001400a50330,one_shot,What California city last hosted the Super Bowl?,San Diego,"['San Diego', 'San Diego', 'San Diego']",1.0,1.0
+56beb2153aeaaa14008c9225,one_shot,Where did the spring meetings of the NFL owners take place?,Boston,"['Boston', 'in Boston', 'May 21, 2013']",1.0,1.0
+56beb2153aeaaa14008c9226,one_shot,On what date was Super Bowl 50 given to Levi's Stadium?,"May 21, 2013","['May 21, 2013', 'May 21, 2013', 'May 21, 2013,']",1.0,1.0
+56beb2153aeaaa14008c9227,one_shot,How much did it cost to build Levi's Stadium?,$1.2 billion,"['$1.2 billion', '$1.2 billion', '$1.2 billion']",1.0,1.0
+56beb2153aeaaa14008c9228,one_shot,"Prior to Super Bowl 50, what was the last Super Bowl in California?",Super Bowl XXXVII,"['Super Bowl XXXVII', 'Super Bowl XXXVII', 'XXXVII']",1.0,1.0
+56beb2153aeaaa14008c9229,one_shot,In what city did the last Super Bowl in California occur?,San Diego,"['San Diego', 'San Diego', 'San Diego']",1.0,1.0
+56bf23363aeaaa14008c952f,one_shot,What year did Levi's Stadium become fully approved to host Super Bowl 50?,2014,"['2013', '2013', '2013']",0.0,0.0
+56bf23363aeaaa14008c9530,one_shot,When did Levi's stadium open to the public? ,December 2014,"['2014', '2014', '2014']",0.0,0.6666666666666666
+56bf23363aeaaa14008c9531,one_shot,How much did it cost to build the stadium where Super Bowl 50 was played?,Rettenbach glacier,"['$1.2 billion', '$1.2 billion', '$1.2 billion']",0.0,0.0
+56bf23363aeaaa14008c9532,one_shot,"What year did a Super Bowl play in the bay area around San Francisco, prior to Super Bowl 50?",2014,"['1985', '1985', '1985']",0.0,0.0
+56bf23363aeaaa14008c9533,one_shot,Which Super Bowl was hosted in San Diego in 2003? ,Super Bowl XXXVII,"['Super Bowl XXXVII', 'Super Bowl XXXVII', 'XXXVII']",1.0,1.0
+56d6f0770d65d21400198268,one_shot,When was San Francisco voted to be the location for Super Bowl 50?,December 2014,"['May 21, 2013', 'May 21, 2013,', 'May 21, 2013']",0.0,0.0
+56d6f0770d65d21400198269,one_shot,When did Levi's Stadium open?,December 2014,"['2014', 'in 2014', '2014']",0.0,0.6666666666666666
+56d6f0770d65d2140019826a,one_shot,When was the last Super Bowl in California?,2003,"['2003', 'in 2003', '2003']",1.0,1.0
+56d6f0770d65d2140019826c,one_shot,Where was the meeting held when the NFL owners voted on the location for Super Bowl 50?,Boston,"['Boston', 'in Boston', 'Boston']",1.0,1.0
+56d98fbfdc89441400fdb562,one_shot,When was Levi's Stadium picked for Super bowl 50?,December 2014,"['May 21, 2013', 'May 21, 2013', 'May 21, 2013']",0.0,0.0
+56d98fbfdc89441400fdb563,one_shot,When did Levi's Stadium open?,December 2014,"['2014.', 'in 2014', '2014']",0.0,0.6666666666666666
+56d98fbfdc89441400fdb564,one_shot,How much did Levi's Stadium cost?,$1.2 billion,"['$1.2 billion', '$1.2 billion', '$1.2 billion']",1.0,1.0
+56d98fbfdc89441400fdb565,one_shot,When was the last time California hosted a Super Bowl?,2003,"['2003.', '2003', '2003']",1.0,1.0
+56be572b3aeaaa14008c9052,one_shot,Who coached each Super Bowl 50 participant in their most recent Super Bowl appearance prior to Super Bowl 50?,John Fox,"['John Fox', 'John Fox', 'Fox']",1.0,1.0
+56beb2a03aeaaa14008c922f,one_shot,How many NFL teams have finished the regular season with one loss?,ten,"['ten', 'ten', 'six']",1.0,1.0
+56beb2a03aeaaa14008c9230,one_shot,How many NFL teams have gone 15-1 in one season?,six,"['six', 'six', 'six']",1.0,1.0
+56beb2a03aeaaa14008c9231,one_shot,Which team in Super Bowl 50 had a 15-1 record?,Carolina Panthers,"['Carolina Panthers', 'The Carolina Panthers', 'Panthers']",1.0,1.0
+56beb2a03aeaaa14008c9232,one_shot,What was the last Super Bowl the Broncos participated in?,Sölden,"['Super Bowl XLVIII', 'Super Bowl XLVIII', 'XLVIII']",0.0,0.0
+56beb2a03aeaaa14008c9233,one_shot,Who was the head coach of the Broncos in Super Bowl XLVIII?,John Fox,"['John Fox', 'John Fox', 'Fox']",1.0,1.0
+56bf28c73aeaaa14008c9539,one_shot,What was the number of times the Denver Broncos played in a Super Bowl by the time they reached Super Bowl 50?,Rettenbach glacier,"['eight', 'eight', 'eight']",0.0,0.0
+56bf28c73aeaaa14008c953a,one_shot,How many NFL teams have had only one loss by the end of a regular season?,ten,"['ten', 'ten', 'ten']",1.0,1.0
+56bf28c73aeaaa14008c953c,one_shot,What was the first Super Bowl that the Carolina Panthers played in? ,Sölden,"['Super Bowl XXXVIII', 'Super Bowl XXXVIII', 'XXXVIII']",0.0,0.0
+56bf28c73aeaaa14008c953d,one_shot,How many teams can boast a 15–1 regular season record?,six,"['six', 'ten', 'ten']",1.0,1.0
+56d6f1190d65d21400198272,one_shot,What seed was the Carolina Panthers?,number one,"['number one', 'number one', 'one']",1.0,1.0
+56d6f1190d65d21400198273,one_shot,What seed was the Denver Broncos?,the number one seeds,"['number one', 'number one', 'one']",0.0,0.8
+56d6f1190d65d21400198274,one_shot,"Prior to Super Bowl 50, when were the Broncos last there?",tztal Glacier Road,"['Super Bowl XLVIII', 'Super Bowl XLVIII', 'Super Bowl XLVIII']",0.0,0.0
+56d6f1190d65d21400198275,one_shot,"Prior to Super Bowl 50, when were the Carolina Panthers last there?",tztal Glacier Road,"['Super Bowl XXXVIII.', 'Super Bowl XXXVIII', 'Super Bowl XXXVIII']",0.0,0.0
+56d6f1190d65d21400198276,one_shot,How many teams have had a 15-1 record for the regular season?,six,"['six', 'ten', 'ten']",1.0,1.0
+56d99179dc89441400fdb56c,one_shot,How many games did the Panthers lose in the regular season before Super Bowl 50?,one,"['one', '1', '1']",1.0,1.0
+56d99179dc89441400fdb56d,one_shot,How many teams up to Super Bowl 50 have been to the championship game eight times?,Rettenbach glacier,"['four', 'four', 'four']",0.0,0.0
+56d99179dc89441400fdb570,one_shot,"Before Super Bowl 50, what was the coach's name that coached both teams for their last Super Bowl appearances?",John Fox,"['John Fox', 'John Fox', 'John Fox']",1.0,1.0
+56be59683aeaaa14008c9058,one_shot,Whic Carolina Panthers running back was waived?,DeAngelo Williams,"['DeAngelo Williams', 'DeAngelo Williams', 'Williams']",1.0,1.0
+56be59683aeaaa14008c9059,one_shot,Which Carolina Panthers wide receiver suffered a torn ACL before the season began?,Kelvin Benjamin,"['Kelvin Benjamin', 'Kelvin Benjamin', 'Benjamin']",1.0,1.0
+56be59683aeaaa14008c905a,one_shot,How many teams have won 15 regular season games since the 16-game schedule was adopted?,seventh,"['7', 'seventh', 'seventh']",1.0,1.0
+56beb3083aeaaa14008c923d,one_shot,In what year did the NFL switch to a 16-game regular season?,1978,"['1978', '1978', '1978']",1.0,1.0
